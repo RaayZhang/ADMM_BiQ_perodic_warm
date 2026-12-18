@@ -1,0 +1,5 @@
+# Install a PyTorch build suitable for the target GPU and driver first.
+# The original experiments used torch 2.7.1. Install it separately.
+numpy
+transformers==5.7.0
+pyarrow
